@@ -335,7 +335,7 @@ function DonorDesk({ session, onSignOut }: { session: Session; onSignOut: () => 
   return (
     <div className="app-shell">
       <header className="topbar">
-        <a className="brand-lockup" href="/" aria-label="Rhythm Donor Desk home">
+        <a className="brand-lockup" href={import.meta.env.BASE_URL} aria-label="Rhythm Donor Desk home">
           <span className="brand-mark"><Droplet size={21} fill="currentColor" strokeWidth={1.6} /></span>
           <span className="brand-copy"><strong>Rhythm Donor Care</strong><small>DONOR DESK</small></span>
         </a>
